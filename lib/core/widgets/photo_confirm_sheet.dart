@@ -48,17 +48,19 @@ class PhotoConfirmSheet extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 12),
+            // The whole photo, so the owner sees exactly what they picked.
             ClipRRect(
               borderRadius: BorderRadius.circular(12),
-              child: Image.file(
-                File(path),
-                key: const Key('confirm-photo'),
+              child: SizedBox(
                 height: photoHeight,
-                fit: BoxFit.cover,
-                errorBuilder: (context, error, stackTrace) => const FoodImage(
-                  imageUrl: '',
-                  height: photoHeight,
-                  iconSize: 48,
+                child: WholePhoto(
+                  image: FileImage(File(path)),
+                  photoKey: const Key('confirm-photo'),
+                  fallback: const FoodImage(
+                    imageUrl: '',
+                    height: photoHeight,
+                    iconSize: 48,
+                  ),
                 ),
               ),
             ),

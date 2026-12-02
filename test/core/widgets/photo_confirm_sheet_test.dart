@@ -1,3 +1,4 @@
+import 'package:ada_rasa_foods/core/widgets/food_image.dart';
 import 'package:ada_rasa_foods/core/widgets/photo_confirm_sheet.dart';
 import 'package:ada_rasa_foods/features/menu/domain/photo_picker.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -45,6 +46,14 @@ void main() {
     expect(find.text('Use photo'), findsOneWidget);
     expect(find.text('Pick another'), findsOneWidget);
     expect(find.text('Cancel'), findsOneWidget);
+  });
+
+  testWidgets('shows the whole photo, so nothing is cut', (tester) async {
+    await openSheet(tester);
+
+    expect(find.byType(WholePhoto), findsOneWidget);
+    final photo = tester.widget<Image>(find.byKey(const Key('confirm-photo')));
+    expect(photo.fit, BoxFit.contain);
   });
 
   testWidgets('Use photo gives use and closes', (tester) async {
