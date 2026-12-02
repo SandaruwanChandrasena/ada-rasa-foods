@@ -1,4 +1,5 @@
 import 'package:ada_rasa_foods/core/theme/app_theme.dart';
+import 'package:ada_rasa_foods/core/widgets/food_image.dart';
 import 'package:ada_rasa_foods/core/widgets/photo_confirm_sheet.dart';
 import 'package:ada_rasa_foods/features/menu/domain/photo_picker.dart';
 import 'package:ada_rasa_foods/features/restaurants/domain/restaurant.dart';
@@ -175,6 +176,42 @@ void main() {
     await show(tester, restaurant: withPhoto);
 
     expect(tester.getSize(photoBox()).height, 180);
+  });
+
+  testWidgets('the saved cover shows the whole photo, not cut',
+      (tester) async {
+    await show(tester, restaurant: withPhoto);
+
+    final cover = find.descendant(
+      of: photoBox(),
+      matching: find.byType(FoodImage),
+    );
+    expect(tester.widget<FoodImage>(cover).wholePhoto, isTrue);
+    expect(
+      find.descendant(of: photoBox(), matching: find.byType(WholePhoto)),
+      findsOneWidget,
+    );
+  });
+
+  testWidgets('a picked photo also shows whole while it uploads',
+      (tester) async {
+    when(() => photo.state).thenReturn(
+      const RestaurantPhotoState(
+        status: RestaurantPhotoStatus.uploading,
+        photoPath: pickedPath,
+        uploadProgress: 0.45,
+      ),
+    );
+    await show(tester, restaurant: withPhoto);
+
+    expect(
+      find.descendant(of: photoBox(), matching: find.byType(WholePhoto)),
+      findsOneWidget,
+    );
+    final picked = tester.widget<Image>(
+      find.byKey(const Key('restaurant-picked-photo')),
+    );
+    expect(picked.fit, BoxFit.contain);
   });
 
   Finder row(String name) => find.byKey(Key('shop-row-$name'));

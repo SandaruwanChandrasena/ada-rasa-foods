@@ -177,6 +177,7 @@ class _LoadedView extends StatelessWidget {
                     imageUrl: dish.imageUrl,
                     borderRadius: 0,
                     iconSize: 72,
+                    wholePhoto: true,
                   ),
                   // A layer, not Opacity, so it stays smooth.
                   if (!dish.available)

@@ -170,11 +170,11 @@ class RestaurantPhotoCard extends StatelessWidget {
 
     final Widget picture;
     if (path != null) {
-      picture = Image.file(
-        File(path),
-        key: const Key('restaurant-picked-photo'),
-        fit: BoxFit.cover,
-        errorBuilder: (context, error, stackTrace) => const _AddPhotoBox(),
+      // The whole photo, never cut, like the Use this photo sheet.
+      picture = WholePhoto(
+        image: FileImage(File(path)),
+        photoKey: const Key('restaurant-picked-photo'),
+        fallback: const _AddPhotoBox(),
       );
     } else if (hasPhoto) {
       picture = FoodImage(
@@ -182,6 +182,7 @@ class RestaurantPhotoCard extends StatelessWidget {
         width: double.infinity,
         height: coverHeight,
         borderRadius: 0,
+        wholePhoto: true,
       );
     } else {
       picture = const _AddPhotoBox();

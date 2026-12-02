@@ -368,11 +368,11 @@ class DishPhotoBox extends StatelessWidget {
 
     final Widget picture;
     if (path != null) {
-      picture = Image.file(
-        File(path),
-        key: const Key('picked-photo'),
-        fit: BoxFit.cover,
-        errorBuilder: (context, error, stackTrace) => const _AddPhotoBox(),
+      // The whole photo, never cut, like the Use this photo sheet.
+      picture = WholePhoto(
+        image: FileImage(File(path)),
+        photoKey: const Key('picked-photo'),
+        fallback: const _AddPhotoBox(),
       );
     } else if (state.photoUrl.isNotEmpty) {
       picture = FoodImage(
@@ -381,6 +381,7 @@ class DishPhotoBox extends StatelessWidget {
         height: height,
         borderRadius: 0,
         iconSize: 48,
+        wholePhoto: true,
       );
     } else {
       picture = const _AddPhotoBox();

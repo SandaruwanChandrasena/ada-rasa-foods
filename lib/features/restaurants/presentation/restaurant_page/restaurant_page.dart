@@ -93,10 +93,12 @@ class _LoadedView extends StatelessWidget {
         slivers: [
           PhotoHeader(
             title: restaurant.name,
+            // The whole photo, so the shop logo or sign is never cut.
             photo: FoodImage(
               imageUrl: restaurant.imageUrl,
               borderRadius: 0,
               iconSize: 72,
+              wholePhoto: true,
             ),
             trailing: (style) => CartIconButton(style: style),
           ),
