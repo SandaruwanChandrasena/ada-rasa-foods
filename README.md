@@ -216,14 +216,14 @@ flutter test
 - Only one time per order status change is saved (`updatedAt`).
 - Images are not cached yet.
 
-## Roadmap
+## Future work
 
-- [ ] Admin: manage users, shops and all orders
-- [ ] Favorites for restaurants and dishes
-- [ ] Order notifications
-- [ ] Food search across all restaurants
-- [ ] Automated Firestore rules tests with the Firebase Emulator
-- [ ] Stage 2: riders, delivery and a live map (OpenStreetMap)
+- Admin: manage users, shops and all orders
+- Favorites for restaurants and dishes
+- Order notifications
+- Food search across all restaurants
+- Automated Firestore rules tests with the Firebase Emulator
+- Stage 2: riders, delivery and a live map (OpenStreetMap)
 
 ---
 
