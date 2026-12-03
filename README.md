@@ -20,10 +20,10 @@
 
 <p align="center">
   <a href="https://youtu.be/5mE5cYXtWWk">
-    <img alt="Watch the Ada Rasa demo video on YouTube" src="https://img.youtube.com/vi/5mE5cYXtWWk/maxresdefault.jpg" width="640" />
+    <img alt="Watch the Ada Rasa demo video on YouTube" src="docs/demo-video.jpg" width="720" />
   </a>
   <br/>
-  <b>Click the picture to watch the demo video</b>
+  <b>Click to watch the demo video on YouTube</b>
 </p>
 
 ---
