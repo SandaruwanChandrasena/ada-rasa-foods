@@ -18,6 +18,12 @@
   <img alt="Platform" src="https://img.shields.io/badge/platform-Android-3DDC84?logo=android&logoColor=white" />
 </p>
 
+<p align="center">
+  <a href="https://youtu.be/Z-0n6gVFTEg">
+    <img alt="Watch the demo video" src="https://img.shields.io/badge/Watch%20the%20demo-YouTube-FF0000?logo=youtube&logoColor=white" />
+  </a>
+</p>
+
 ---
 
 ## About
