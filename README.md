@@ -216,7 +216,7 @@ flutter test
 - Only one time per order status change is saved (`updatedAt`).
 - Images are not cached yet.
 
-## Future work
+## Future works
 
 - Admin: manage users, shops and all orders
 - Favorites for restaurants and dishes
