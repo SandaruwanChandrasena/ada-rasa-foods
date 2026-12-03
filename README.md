@@ -19,9 +19,11 @@
 </p>
 
 <p align="center">
-  <a href="https://youtu.be/Z-0n6gVFTEg">
-    <img alt="Watch the demo video" src="https://img.shields.io/badge/Watch%20the%20demo-YouTube-FF0000?logo=youtube&logoColor=white" />
+  <a href="https://youtu.be/5mE5cYXtWWk">
+    <img alt="Watch the Ada Rasa demo video on YouTube" src="https://img.youtube.com/vi/5mE5cYXtWWk/maxresdefault.jpg" width="640" />
   </a>
+  <br/>
+  <b>Click the picture to watch the demo video</b>
 </p>
 
 ---
@@ -73,20 +75,6 @@ The app is built in two stages:
 - Firestore security rules check each user's role and allow only valid order status steps.
 - Layouts are safe for large phone fonts (text shrinks or ends with "...").
 - Every animation follows the Reduce animations setting.
-
----
-
-## Screenshots
-
-> Add screenshots to `docs/screenshots/` and they will show here.
-
-| Customer home | Restaurant page | Cart | Order status |
-| --- | --- | --- | --- |
-| <img src="docs/screenshots/customer_home.png" width="180" /> | <img src="docs/screenshots/restaurant_page.png" width="180" /> | <img src="docs/screenshots/cart.png" width="180" /> | <img src="docs/screenshots/order_status.png" width="180" /> |
-
-| Owner dashboard | Orders board | Menu | Shop profile |
-| --- | --- | --- | --- |
-| <img src="docs/screenshots/owner_dashboard.png" width="180" /> | <img src="docs/screenshots/orders_board.png" width="180" /> | <img src="docs/screenshots/menu.png" width="180" /> | <img src="docs/screenshots/owner_profile.png" width="180" /> |
 
 ---
 
